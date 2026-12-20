@@ -1,0 +1,3 @@
+Name,Vendor,Category,Amount,Currency,Billing Cycle,Monthly Equivalent,Yearly Equivalent,Next Renewal Date,Status,Auto Renew,Payment Method,Website URL,Notes
+MongoDB Atlas Flex,MongoDB,Cloud & Dev,9,USD,monthly,9,108,2026-12-18,active,Yes,Amex •• 1004,https://www.mongodb.com/atlas,Side-project staging cluster
+GitHub Copilot Pro,GitHub,Cloud & Dev,10,USD,monthly,10,120,2026-12-23,active,Yes,Visa •• 4242,https://github.com/features/copilot,Personal developer productivity seat
