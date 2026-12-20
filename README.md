@@ -64,11 +64,11 @@ Recurring charges across developer tools, streaming services, cloud hosting, dom
 
 ```mermaid
 flowchart LR
-    UI["React 18 + Vite UI<br/>(localhost:5173)"] -->|"/api/* (Vite proxy)"| API["Express.js API<br/>(localhost:5000)"]
-    API --> VAL["Zod Validators &<br/>Centralized Error Handler"]
-    VAL --> CTRL["Controllers<br/>(Subscriptions & Settings)"]
-    CTRL --> UTIL["Pure Billing Engine<br/>(UTC dates & normalization)"]
-    CTRL --> DB[("MongoDB Atlas<br/>subledger / subledger_test")]
+    UI["React 18 + Vite UI"] -->|"API proxy"| API["Express.js API"]
+    API --> VAL["Zod Validators & Error Handler"]
+    VAL --> CTRL["Controllers (Subscriptions & Settings)"]
+    CTRL --> UTIL["Pure Billing Engine (UTC math)"]
+    CTRL --> DB[("MongoDB Atlas")]
 ```
 
 ### Key Architectural Decisions
